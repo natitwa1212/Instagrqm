@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>InstaClone</title>
+
+<style>
+body {
+    margin: 0;
+    background: #fafafa;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background: white;
+    padding: 15px;
+    border-bottom: 1px solid #ddd;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.stories {
+    display: flex;
+    overflow-x: auto;
+    background: white;
+    padding: 15px;
+    gap: 15px;
+}
+
+.story {
+    text-align: center;
+    min-width: 65px;
+}
+
+.story img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: 3px solid #e1306c;
+    object-fit: cover;
+}
+
+.post {
+    background: white;
+    margin-top: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+.post img {
+    width: 100%;
+    display: block;
+}
+
+.actions {
+    padding: 12px;
+    font-size: 25px;
+}
+
+.caption {
+    padding: 0 12px 15px;
+}
+
+button {
+    border: none;
+    background: none;
+    font-size: 25px;
+}
+</style>
+</head>
+
+<body>
+
+<header>InstaClone 📸</header>
+
+<div class="stories">
+<div class="story">👤<p>Your story</p></div>
+<div class="story">❤️<p>Alex</p></div>
+<div class="story">💙<p>Sarah</p></div>
+<div class="story">🔥<p>David</p></div>
+</div>
+
+<div class="post">
+<h3> 👤 Alex Johnson</h3>
+
+<img src="https://picsum.photos/600/500" alt="Post">
+
+<div class="actions">
+<button onclick="like(this)">♡</button>
+<button>💬</button>
+<button>➤</button>
+</div>
+
+<div class="caption">
+<strong>Alex Johnson</strong>
+Welcome to my InstaClone! 📸
+</div>
+</div>
+
+<script>
+function like(button) {
+    button.innerHTML =
+    button.innerHTML === "♡" ? "❤️" : "♡";
+}
+</script>
+
+</body>
+</html>
+

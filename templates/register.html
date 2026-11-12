@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<h1 class="brand-logo">instagrqm 📸</h1>
+
+<style>
+body {
+    background: #fafafa;
+    font-family: Arial;
+    text-align: center;
+    padding: 30px;
+}
+.brand-logo {
+    font-family: 'Pacifico', cursive;
+    font-size: 36px;
+    font-weight: normal;
+}
+.box {
+    background: white;
+    padding: 25px;
+    margin: 40px auto;
+    max-width: 350px;
+    border: 1px solid #ddd;
+}
+
+h1 {
+    font-size: 35px;
+}
+
+input {
+    width: 90%;
+    padding: 13px;
+    margin: 8px 0;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+button {
+    width: 100%;
+    padding: 13px;
+    background: #0095f6;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+
+
+<h3>Create your account</h3>
+
+<form method="POST">
+
+<input name="username"
+placeholder="Choose username"
+required maxlength="30">
+<input name="email"
+type="email"
+placeholder="Enter your email address"
+required>
+
+<input name="password"
+type="password"
+placeholder="Create password (8+ characters)"
+required minlength="8">
+
+<button type="submit">Sign Up</button>
+
+</form>
+
+<p>Already registered?</p>
+
+<a href="/login">Log in</a>
+
+</div>
+
+</body>
+</html>
