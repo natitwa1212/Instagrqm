@@ -97,6 +97,9 @@ def upload_profile_pic():
     return redirect('/profile')
 @app.route('/')
 def home():
+    if not session.get('username'):
+     return redirect('/login')
+
     conn = database()
 
     posts = conn.execute('''
